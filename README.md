@@ -21,31 +21,31 @@ on an extension $K = \mathbb{Q}_p[X]/ (P)$ when $P$ is known.
 
 In alphabetic order : 
 
-- **[Commensurability criterion] (./src/commensurability_criterion.py)** Gives a poly-time criterion to determine whether a basis is $N$-orthogonal (needs a diagonal representation of the norm $N$).
+- **[Commensurability criterion](./src/commensurability_criterion.py)** Gives a poly-time criterion to determine whether a basis is $N$-orthogonal (needs a diagonal representation of the norm $N$).
 
-- **[CVP naive] (./src/CVP_naive.py)** First algorithm that solves the CVP in the special case of an extension $K/\mathbb{Q}_p$, in exponential time. This code may have problems. Another one is given below (see orthogonalisation with oracle).
+- **[CVP naive](./src/CVP_naive.py)** First algorithm that solves the CVP in the special case of an extension $K/\mathbb{Q}_p$, in exponential time. This code may have problems. Another one is given below (see orthogonalisation with oracle).
 
-- **[CVP with orthogonal basis] (./src/CVP_ortho_basis.py)** Poly-time algorithm solving the CVP with the help of an $N$-orthogonal basis.
+- **[CVP with orthogonal basis](./src/CVP_ortho_basis.py)** Poly-time algorithm solving the CVP with the help of an $N$-orthogonal basis.
 
-- **[Decision orthogonality with oracle] (./src/decide_ortho_oracle.py)** Algorithm deciding whether a basis of $V$ is $N$-orthogonal when the norm is given as an oracle, achieving the lower bound (which is exponential).
+- **[Decision orthogonality with oracle](./src/decide_ortho_oracle.py)** Algorithm deciding whether a basis of $V$ is $N$-orthogonal when the norm is given as an oracle, achieving the lower bound (which is exponential).
 
-- **[Decision $\| \cdot \|_{\infty}$-orthogonality] (./src/decide_N-infty_ortho.py)** Poly-time algorithm deciding whether a basis of $V$ is orthogonal when $N$ is the usual infinity norm.
+- **[Decision $\| \cdot \|_{\infty}$-orthogonality](./src/decide_N-infty_ortho.py)** Poly-time algorithm deciding whether a basis of $V$ is orthogonal when $N$ is the usual infinity norm.
 
-- **[Decision $\| \cdot \|_{\infty}$-orthogonality with SNF] (./src/decide_N-infty_ortho_SNF.py)** Poly-time algorithm deciding whether a basis of $V$ is orthogonal when $N$ is the usual infinity norm, using the Smith Normal Form over $\mathbb{Z}_p$.
+- **[Decision $\| \cdot \|_{\infty}$-orthogonality with SNF](./src/decide_N-infty_ortho_SNF.py)** Poly-time algorithm deciding whether a basis of $V$ is orthogonal when $N$ is the usual infinity norm, using the Smith Normal Form over $\mathbb{Z}_p$.
 
-- **[LVP naive] (./src/LVP_naive.py)** First algorithm that solves the LVP in the special case of an extension $K/\mathbb{Q}_p$, in exponential time.
+- **[LVP naive](./src/LVP_naive.py)** First algorithm that solves the LVP in the special case of an extension $K/\mathbb{Q}_p$, in exponential time.
 
-- **[LVP with orthogonal basis] (./src/LVP_ortho_basis.py)** Poly-time algorithm for solving the LVP with the help of an $N$-orthogonal basis.
+- **[LVP with orthogonal basis](./src/LVP_ortho_basis.py)** Poly-time algorithm for solving the LVP with the help of an $N$-orthogonal basis.
 
-- **[Norms over $\mathbb{Q}_p$] (./src/norms_over_Qp.py)** Module for easier use of any norm over $\mathbb{Q}_p$.
+- **[Norms over $\mathbb{Q}_p$](./src/norms_over_Qp.py)** Module for easier use of any norm over $\mathbb{Q}_p$.
 
-- **[Pseudo-inverse metric criterion] (./src/pseudo_inverse_criterion.py)** Gives a poly-time criterion to determine whether a basis is $N$-orthogonal (needs a diagonal representation of the norm $N$). Not as good as the commensurability criterion.
+- **[Pseudo-inverse metric criterion](./src/pseudo_inverse_criterion.py)** Gives a poly-time criterion to determine whether a basis is $N$-orthogonal (needs a diagonal representation of the norm $N$). Not as good as the commensurability criterion.
 
-- **[Orthogonalization and CVP with oracle] (./src/DESCEND.py)** Provides an algorithm for orthogonalizing any basis of V when the norm is given as an oracle, achieving a polynomial-factor approximation of the lower bound (which is exponential).
+- **[Orthogonalization and CVP with oracle](./src/DESCEND.py)** Provides an algorithm for orthogonalizing any basis of V when the norm is given as an oracle, achieving a polynomial-factor approximation of the lower bound (which is exponential).
 
-- **[Orthogonalization of $K/\mathbb{Q}_p$] (./src/orthogonalize_K.py)** Provides a poly-time algorithm for orthogonalizing an extension $K/\mathbb{Q}_p$ seen as a vector space over $\mathbb{Q}_p$ with norm $|\cdot|_p$.
+- **[Orthogonalization of $K/\mathbb{Q}_p$](./src/orthogonalize_K.py)** Provides a poly-time algorithm for orthogonalizing an extension $K/\mathbb{Q}_p$ seen as a vector space over $\mathbb{Q}_p$ with norm $|\cdot|_p$.
 
-- **[Orthogonalization of $\mathcal{L}$] (./src/ortho_lattice_with_base_V.py)** Provides a poly-time algorithm for orthogonalizing a lattice $\mathcal{L}$ with the help of an $N$-orthogonal basis of the vector space V.
+- **[Orthogonalization of $\mathcal{L}$](./src/ortho_lattice_with_base_V.py)** Provides a poly-time algorithm for orthogonalizing a lattice $\mathcal{L}$ with the help of an $N$-orthogonal basis of the vector space V.
 
 
 
