@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite it, together with the article
+  of each algorithm you use (see the references below and the README).
+title: "padic_lattices: exact algorithms on p-adic lattices"
+type: software
+authors:
+  - family-names: Fromonot
+    given-names: Pierre
+    affiliation: "Université de Limoges"
+repository-code: "https://github.com/Synthettikk/p-adic-Lattices-for-Cryptography"
+license: MIT
+keywords:
+  - p-adic numbers
+  - lattices
+  - cryptography
+  - SageMath
+references:
+  - type: article
+    title: "On the Complexity of Computing with p-adic Lattices"
+    authors:
+      - family-names: Fromonot
+        given-names: Pierre
+      - family-names: Haiech
+        given-names: Mercedes
+      - family-names: Vaccon
+        given-names: Tristan
+    year: 2026
+    url: "https://arxiv.org/abs/2610.38535"
+  - type: article
+    title: "On Some Computational Problems in Local Fields"
+    authors:
+      - family-names: Deng
+        given-names: Yingpu
+      - family-names: Luo
+        given-names: Lixia
+      - family-names: Pan
+        given-names: Yanbin
+      - family-names: Xiao
+        given-names: Guanju
+    journal: "Journal of Systems Science and Complexity"
+    volume: 35
+    start: 1191
+    end: 1200
+    year: 2022
+    doi: "10.1007/s11424-021-0074-8"
+  - type: article
+    title: "Norm Orthogonal Bases and Invariants of p-adic Lattices"
+    authors:
+      - family-names: Zhang
+        given-names: Chi
+      - family-names: Deng
+        given-names: Yingpu
+      - family-names: Wang
+        given-names: Zhaonan
+    year: 2023
+    url: "https://arxiv.org/abs/2311.17415"
+  - type: article
+    title: "Notes on the LVP and the CVP in p-adic Fields"
+    authors:
+      - family-names: Zhang
+        given-names: Chi
+      - family-names: Yao
+        given-names: Mingqian
+    year: 2025
+    url: "https://arxiv.org/abs/2512.24207"

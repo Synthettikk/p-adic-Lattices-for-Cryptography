@@ -1,0 +1,27 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  sage:
+    name: SageMath
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        shell: bash -el {0}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: conda-incubator/setup-miniconda@v4
+        with:
+          miniforge-version: latest
+          environment-file: environment.yml
+          activate-environment: padic-lattices
+          conda-remove-defaults: "true"
+      - name: Show the Sage version
+        run: python -c "from sage.version import version; print(version)"
+      - name: Run the tests
+        run: python -m pytest -q -p no:cacheprovider

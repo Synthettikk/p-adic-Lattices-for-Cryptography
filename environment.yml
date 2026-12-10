@@ -1,0 +1,6 @@
+name: padic-lattices
+channels:
+  - conda-forge
+dependencies:
+  - sage=10.10
+  - pytest
