@@ -1,5 +1,7 @@
 # $p$-adic Lattices for Cryptography
 
+[![tests](https://github.com/Synthettikk/p-adic-Lattices-for-Cryptography/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Synthettikk/p-adic-Lattices-for-Cryptography/actions/workflows/tests.yml)
+
 > **Restructuring in progress.** This repository is being turned into the
 > `padic_lattices` package (see issue #1). The original scripts are archived at tag
 > [`archive-2026-08`](https://github.com/Synthettikk/p-adic-Lattices-for-Cryptography/tree/archive-2026-08).
