@@ -30,10 +30,11 @@ Any environment where `import sage.all` works is fine.
 - **Notation follows the articles:** `p` the prime, `n` the dimension, `m` the rank
   of a lattice, `N` a norm, `(A, c)` a diagonal representation, `nu_max` and `l_max`
   for the largest commensurability multiplicities. Vectors are the columns of a matrix.
-- **Exact and certified.** Norm values are exact (`NormValue`); floating-point numbers
-  are not used. Scalars are SageMath p-adic numbers (`Qp(p, prec)`), and rational
-  inputs are converted to them. A p-adic computation either returns a certified result
-  or raises `InsufficientPrecisionError`; never test an inexact p-adic number for
-  exact equality with zero.
+- **Exact norm values, SageMath precision.** Norm values are exact (`NormValue`);
+  floating-point numbers are not used. Scalars are SageMath p-adic numbers
+  (`Qp(p, prec)`), and rational inputs are converted to them. p-adic computations
+  follow SageMath's conventions: they run at the working precision, and a number
+  is zero when it is zero at that precision (`x.is_zero()`). Results are correct
+  as soon as the precision is large enough.
 - If generative AI helped with a contribution, say so in the pull request
   (see `AI_USAGE.md`).
